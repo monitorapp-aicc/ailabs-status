@@ -1,7 +1,7 @@
 url: https://ailabs-api.monitorapp.com/v1/ailabs/api/mis_report
-status: degraded
+status: up
 code: 200
-responseTime: 12197
-lastUpdated: 2026-12-01T11:05:23.332Z
+responseTime: 2497
+lastUpdated: 2026-12-01T11:38:14.358Z
 startTime: 2025-05-22T01:10:57.478Z
 generator: Upptime <https://github.com/upptime/upptime>
