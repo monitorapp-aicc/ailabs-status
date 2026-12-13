@@ -1,7 +1,7 @@
 url: https://ailabs-api.monitorapp.com/v1/analysis/file/status?id=100
 status: up
 code: 200
-responseTime: 735
-lastUpdated: 2026-12-12T12:13:42.915Z
+responseTime: 679
+lastUpdated: 2026-12-13T09:56:06.427Z
 startTime: 2025-05-20T06:03:32.554Z
 generator: Upptime <https://github.com/upptime/upptime>
